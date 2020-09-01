@@ -1,13 +1,12 @@
 # Iniciando..
+***
+***
 
-~~~
-~~~
+ 1- Crear archivos .gitignore y md .
 
+ 2- Agregar licencia MIT.
 
-- crear archivos .gitignore y md
-
- 1- Instalar Nodejs y Curl: 
-
+ 3- Instalar Nodejs y Curl: 
 ~~~
   sudo apt-get install curl
 
@@ -19,15 +18,17 @@ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/source
 sudo apt-get update && sudo apt-get install yarn 
 ~~~
 
- 2- crear folder backend `mkdir backend`
+ 4- crear folder backend `mkdir backend`
 
- 3- crear package.json 'npm init' en folder backend. Luego configurarlo con los datos del proyecto.
+ 5- crear package.json `npm init` en folder backend. Luego configurarlo con los datos del proyecto.
 
- 4- Instalar Express y body-parser 'npm install express body-parser --save'
+ 6- Instalar Express y body-parser `npm install express body-parser --save`
 
- 5- Instalar ORM Sequelize npm install --save sequelize
+ 7- Instalar ORM Sequelize `npm install --save sequelize`
 
- 6- Instalar cliente de Sequelize npm install --save-dev sequelize-cli para manejar seeders 
+ 8- Instalar cliente de Sequelize `npm install --save-dev sequelize-cli` para manejar seeders 
  
- 7- Instarlar Morgan y Nodemon npm  install - g morgan nodemon --save
+ 9- Instalar Morgan y Nodemon `npm  install - g morgan nodemon --save`
+ 
+ 10- 
 
