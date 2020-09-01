@@ -27,5 +27,49 @@ Comenzando a persistir ...
 
 *****
 
+## Entonces...
+***
+***
+Para crear una entidad por ejemplo Venta la defino dentro de backend de la siguiente manera:
+
+´´´javascript
+
+"use strict";
+const { Sequelize, Op, Model } = require("sequelize");
+const {Cliente}    = require("./sequelizeConnection")
+module.exports = function (sequelize, DataTypes) {
+  const Venta = sequelize.define(
+    "Venta",
+    {
+      fecha: DataTypes.DATE,
+      facturado: DataTypes.BOOLEAN,
+      saldoCobrado: DataTypes.INTEGER,
+      montoSinCobrar: DataTypes.INTEGER,
+      tipoDePago: DataTypes.STRING,
+    },
+
+    {
+      tableName: "Ventas",
+      modelName: "Venta",
+    }
+  );
+
+
+  
+
+
+
+
+
+
+
+
+    console.log("SOY VENTA:", Venta === sequelize.models.Venta);
+
+  return Venta;
+};
+
+´´´
+
         
 
