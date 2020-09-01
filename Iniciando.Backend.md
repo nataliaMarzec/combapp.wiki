@@ -32,4 +32,4 @@ sudo apt-get update && sudo apt-get install yarn
  
  10- Instalar base de datos Mysql2 `npm install --save mysql2`
 
- 11- Agregar arquitectura Sequelize para seeders `npx sequelize-cli init`
+ 11- Para crear un proyecto vacío que contenga los seeders ejecutar `npx sequelize-cli init`
