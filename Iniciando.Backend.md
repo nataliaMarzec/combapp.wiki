@@ -30,5 +30,5 @@ sudo apt-get update && sudo apt-get install yarn
  
  9- Instalar Morgan y Nodemon `npm  install - g morgan nodemon --save`
  
- 10- 
+ 10- Instalar base de datos Mysql2 `npm install --save mysql2`
 
