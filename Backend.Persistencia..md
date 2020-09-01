@@ -32,8 +32,7 @@ Comenzando a persistir ...
 ***
 Para crear una entidad por ejemplo Venta la defino dentro de backend de la siguiente manera:
 
-´´´javascript
-
+```javascript
 "use strict";
 const { Sequelize, Op, Model } = require("sequelize");
 const {Cliente}    = require("./sequelizeConnection")
@@ -53,23 +52,9 @@ module.exports = function (sequelize, DataTypes) {
       modelName: "Venta",
     }
   );
-
-
-  
-
-
-
-
-
-
-
-
-    console.log("SOY VENTA:", Venta === sequelize.models.Venta);
-
   return Venta;
 };
-
-´´´
+```
 
         
 
