@@ -6,7 +6,7 @@
 
  2- Agregar licencia MIT.
 
- 3- Instalar Nodejs y Curl: 
+ 3- Instalar Nodejs , Curl y Yarn: 
 ~~~
   sudo apt-get install curl
 
