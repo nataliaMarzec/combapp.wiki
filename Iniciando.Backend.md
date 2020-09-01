@@ -1,10 +1,8 @@
 # Iniciando..
 
 ~~~
+~~~
 
-***
-
-## Iniciando: 
 
 - crear archivos .gitignore y md
 
@@ -20,7 +18,8 @@ sudo apt-get install -y nodejs
 echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
 sudo apt-get update && sudo apt-get install yarn 
 ~~~
- 2- crear folder backend 'mkdir backend'
+
+ 2- crear folder backend `mkdir backend`
 
  3- crear package.json 'npm init' en folder backend. Luego configurarlo con los datos del proyecto.
 
