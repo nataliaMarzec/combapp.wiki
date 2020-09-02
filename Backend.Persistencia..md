@@ -115,7 +115,7 @@ Aclaración:
 
 `npx sequelize-cli seed:generate --name Venta`
  
-  Ahora se edita `_venta.js_` para insertar sus datos a la tabla Ventas:
+  Ahora se edita el archivo que se generó `xxxxxxxxxxxx-Venta.js` para insertar sus datos a la tabla Ventas:
 ```javascript
 'use strict';
 
