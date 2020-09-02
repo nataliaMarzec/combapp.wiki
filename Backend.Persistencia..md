@@ -144,4 +144,9 @@ Luego comprometer el archivo a la base de datos:
 
 `npx sequelize-cli db:seed:all`
         
+![Captura de pantalla de 2020-09-01 22-23-06](https://user-images.githubusercontent.com/43456410/91921831-d9229200-eca2-11ea-9742-4243d4d0991c.png)
+
+...y en la base de datos:
+
+
 
