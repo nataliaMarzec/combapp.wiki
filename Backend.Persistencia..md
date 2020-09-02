@@ -139,7 +139,9 @@ module.exports = {
   }
 };
 ```
-Luego se ejecuta:
-``
+
+Luego comprometer el archivo a la base de datos:
+
+`npx sequelize-cli db:seed:all`
         
 
