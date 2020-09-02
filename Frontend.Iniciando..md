@@ -2,7 +2,11 @@
 ***
 ***
 
-1- Crear folder Frontend en proyecto
-2 -Ejecutar dentro del proyecto 
- 
- `/combapp$ git clone https://github.com/coreui/coreui-free-react-admin-template.git frontend`
+1- Creando frontend:
+
+ ```
+ /combapp$ git clone https://github.com/coreui/coreui-free-react-admin-template.git frontend
+ /combapp/$ cd frontend
+ /combapp/frontend$ npm install
+
+ ```
