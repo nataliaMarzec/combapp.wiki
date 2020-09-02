@@ -102,7 +102,8 @@ module.exports = {
 
 Luego ejecuto en consola:
 
-Aclaración:En este proyecto solo se trabajan las migraciones en una primera instancia para modificar fácilmente la base de datos, no es el objetivo de este software las migraciones,sin embargo si los seeders para cargar la base de datos. :exclamation: :grey_exclamation: :+1: 
+Aclaración:
+  En este proyecto solo se trabajan las migraciones en una primera instancia para modificar fácilmente la base de datos, no es el objetivo de este software las migraciones,sin embargo *sí* los seeders para cargar la base de datos. :exclamation: :grey_exclamation: :+1: 
 
 * Para migrar:
 
