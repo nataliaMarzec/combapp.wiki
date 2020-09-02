@@ -55,6 +55,57 @@ module.exports = function (sequelize, DataTypes) {
   return Venta;
 };
 ```
+Integro Venta al archivo SequelizeConnection.js
+
+```javascript
+'use strict'
+
+const Sequelize = require('sequelize');
+const VentaModel=require('./venta');
+
+const DBURL='mysql://nat:miPassword@localhost:3306/combapp'
+let sequelize=new Sequelize(DBURL,{
+   operatorsAliases:'false',
+    pool: {
+    max: 10,
+    min: 0,
+    acquire: 30000,
+    idle: 10000
+  }
+});
+
+var models={}
+models=sequelize
+models=Sequelize
+
+const Venta= VentaModel(sequelize,Sequelize);
+
+sequelize.authenticate()
+ .then(() => {
+   console.log('BD_CONECTADA!!');
+ })
+ .catch(err => {
+   console.error('ERROR,_BD_NO_CONECTADA:', err);
+ });
+
+sequelize.sync()
+  .then(() => {
+    console.log(`Base de datos y tablas creadas, modelos sincronizados!`)
+    console.log("SOY VENTA SYNC:",Venta=== sequelize.models.Venta);   
+  })
+
+module.exports = {
+  sequelize,
+  Venta
+};
+```
+
+Luego ejecuto en consola:
+   
+'npx sequelize-cli migration:generate --name Venta'  :arrow_right:Si se quiere migrar la entidad Venta.
+
+'npx sequelize-cli db:migrate' :arrow_right: si se quiere migrar todos las entidades.
+
 
         
 
