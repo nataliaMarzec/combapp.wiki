@@ -8,7 +8,7 @@
 
 [backend-instalaciones](https://medium.com/@tomasmalio/node-js-express-y-mysql-con-sequelize-ec0a7c0ae292)
 
-[sequelize.or](https://sequelize.org/master/manual/getting-started.html)
+[sequelize.org](https://sequelize.org/master/manual/getting-started.html)
 
 [Markdown](https://sourceforge.net/p/console/wiki/markdown_syntax/)
 
