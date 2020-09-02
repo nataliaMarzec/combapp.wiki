@@ -148,5 +148,7 @@ Luego comprometer el archivo a la base de datos:
 
 ...y en la base de datos:
 
+![Captura de pantalla de 2020-09-01 22-29-24](https://user-images.githubusercontent.com/43456410/91921975-2bfc4980-eca3-11ea-8962-39fe3dd61d3f.png)
+
 
 
