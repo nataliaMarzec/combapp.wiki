@@ -117,7 +117,29 @@ Aclaración:
  
   Ahora se edita `_venta.js_` para insertar sus datos a la tabla Ventas:
 ```javascript
+'use strict';
 
+module.exports = {
+  up: async (queryInterface, Sequelize) => {
+
+    
+      await queryInterface.bulkInsert('Cliente', [{
+      nombre: 'Brandon',
+      apellido: 'Adam',
+      cuit:'27350268263',
+      razonSocial:'developer',
+      telefono:'2478302010',
+      email:'b_adam@gmail.com',
+     }], {});
+    
+  },
+
+  down: async (queryInterface, Sequelize) => {
+    await queryInterface.bulkDelete('Venta', null, {});
+  }
+};
 ```
+Luego se ejecuta:
+``
         
 
