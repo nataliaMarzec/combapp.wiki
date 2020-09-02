@@ -105,13 +105,13 @@ Luego ejecuto en consola:
 Aclaración:
   En este proyecto solo se trabajan las migraciones en una primera instancia para modificar fácilmente la base de datos, no es el objetivo de este software las migraciones,sin embargo *sí* los seeders para cargar la base de datos. :exclamation: :grey_exclamation: :+1: 
 
-* Para migrar:
+### Para migrar:
 
 `npx sequelize-cli migration:generate --name Venta`  :arrow_right:Si se quiere migrar la entidad Venta.
 
 `npx sequelize-cli db:migrate` :arrow_right: si se quiere migrar todos las entidades.
 
-* Para seeders:
+### Para seeders:
 
 `npx sequelize-cli seed:generate --name Venta`
  
