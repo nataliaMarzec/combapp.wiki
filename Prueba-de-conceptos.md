@@ -64,11 +64,9 @@ _...En proceso de desarrollo..._
 
     con el objetivo de facilitar el desarrollo de aplicaciones en una sola página. 
 
-***CoreUi****:
+***CoreUi***:
 
    Es un template para la Interfafaz de usuario.Vista.
-
-
 
 ***Requerimientos***:
 
