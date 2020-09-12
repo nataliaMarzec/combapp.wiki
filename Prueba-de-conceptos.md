@@ -87,6 +87,6 @@ _...En proceso de desarrollo..._
 - Hacer alta baja y modificación de Artículos
 - Hacer alta baja y modificación de Facturas
 
-![arquitectura](https://user-images.githubusercontent.com/43456410/92993462-26370d00-f4c8-11ea-86ca-eefa3be218d7.png)
+![arquitecturaCombapp](https://user-images.githubusercontent.com/43456410/92993629-76fb3580-f4c9-11ea-9add-8cc75106e115.png)
 
 
