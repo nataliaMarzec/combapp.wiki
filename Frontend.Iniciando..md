@@ -12,4 +12,4 @@
 
  ```
 
-(![reactjs](https://user-images.githubusercontent.com/43456410/92992554-351ac100-f4c2-11ea-9713-61eb188be729.png))
+              ![reactjs](https://user-images.githubusercontent.com/43456410/92992554-351ac100-f4c2-11ea-9713-61eb188be729.png)
