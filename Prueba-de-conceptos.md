@@ -66,9 +66,9 @@ _...En proceso de desarrollo..._
 
 ***CoreUi***:
 
-   ´Es un template para la Interfafaz de usuario.Vista.´
+   ´ Es un template para la Interfafaz de usuario.Vista. ´
 
-***Requerimientos***:
+***Casos de uso***:
 
 - Definir arquitectura del software
 - Registrar datos de Clientes en formulario.
