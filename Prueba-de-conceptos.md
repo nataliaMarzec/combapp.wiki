@@ -86,6 +86,8 @@ _...En proceso de desarrollo..._
 - Hacer alta baja y modificación de Ventas
 - Hacer alta baja y modificación de Artículos
 - Hacer alta baja y modificación de Facturas
+                                 
+                                                      REACTJS                 NODEJS/EXPRESS
 
 ![arquitecturaCombapp](https://user-images.githubusercontent.com/43456410/92993629-76fb3580-f4c9-11ea-9add-8cc75106e115.png)
 
