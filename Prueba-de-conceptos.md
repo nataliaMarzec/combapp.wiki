@@ -11,7 +11,7 @@
 
 *****
  Incluye en esta esta etapa lista de tareas, registros y abm de Clientes,Ventas,Facturas y Artículos.
- No incluye selector de Articulos y totales de cobro.
+ Incluye manejo de registros .Facturación. Gestión administrativa.Controlar la caja de ventas.
  En términos generales no incluye implementaciones personalizadas.
 
 ***Presentación***:
