@@ -12,6 +12,7 @@
 *****
  Incluye en esta esta etapa lista de tareas, registros y abm de Clientes,Ventas,Facturas y Artículos.
  No incluye selector de Articulos y totales de cobro.
+ En términos generales no incluye implementaciones personalizadas.
 
 ***Presentación***:
 
