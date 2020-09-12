@@ -37,21 +37,31 @@ _...En proceso de desarrollo..._
    - CoreUi 
 
 ### Nodejs:
+
     Motor que compila javascript consiguiendo una velocidad más alta y es capaz de manejar un gran número de conexiones.
     
 ### Express:
+
     Es un framework para Node.js que nos proporciona funcionalidades como el enrutamiento, opciones para gestionar sesiones y cookies,etc.
+
     Es un framework basado en http.
 
-### Sequelize: Es un ORM para Nodejs que nos permite manipular varias bases de datos SQL facilmente.
+***Sequelize***:
 
-### Mysql :Gestor de base de datos.
+    Es un ORM para Nodejs que nos permite manipular varias bases de datos SQL facilmente.
 
-### Reactjs:
+***Mysql*** :
+
+    Gestor de base de datos.
+
+***Reactjs***:
+
     Es una biblioteca Javascript de código abierto diseñada para crear interfaces de usuario con el objetivo de facilitar el 
     desarrollo de aplicaciones en una sola página. 
 
-### CoreUi: Es un template para la Interfafaz de usuario.Vista.
+***CoreUi****:
+
+   Es un template para la Interfafaz de usuario.Vista.
 
 
 
