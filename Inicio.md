@@ -8,7 +8,9 @@ _...En proceso de desarrollo..._
 
 ***Presentación***:
 
- COMBAPP es un software genérico que administra tareas contables, a modo de organizador comercial. Permite observar los movimientos de la entidad laboral. Otorga flexibilidad, simple gestión, sin necesidad de conocimientos contables.
+ COMBAPP es un software genérico que administra tareas contables, a modo de organizador comercial.
+
+ Permite observar los movimientos de la entidad laboral. Otorga flexibilidad, simple gestión, sin necesidad de conocimientos contables.
 
 # Prueba de conceptos (fecha de entrega: 12/09/2020)
   
@@ -42,7 +44,9 @@ _...En proceso de desarrollo..._
     
 ### Express:
 
-    Es un framework para Node.js que nos proporciona funcionalidades como el enrutamiento, opciones para gestionar sesiones y cookies,etc.
+    Es un framework para Node.js que nos proporciona funcionalidades como el enrutamiento,
+
+    opciones para gestionar sesiones y cookies,etc.
 
     Es un framework basado en http.
 
@@ -56,8 +60,9 @@ _...En proceso de desarrollo..._
 
 ***Reactjs***:
 
-    Es una biblioteca Javascript de código abierto diseñada para crear interfaces de usuario con el objetivo de facilitar el 
-    desarrollo de aplicaciones en una sola página. 
+    Es una biblioteca Javascript de código abierto diseñada para crear interfaces de usuario
+
+    con el objetivo de facilitar el desarrollo de aplicaciones en una sola página. 
 
 ***CoreUi****:
 
