@@ -1,10 +1,14 @@
-_...En proceso de desarrollo..._
 
 ***
 ***
+***Motivación***: 
 
+  La utilización de un software de fácil entendimiento para el usuario.
+  Manejo organizado de las tareas comerciales diarias.
 
 *****
+ Incluye en esta esta etapa lista de tareas, registros y abm de Clientes,Ventas,Facturas y Artículos.
+ No incluye selector de Articulos y totales de cobro.
 
 ***Presentación***:
 
