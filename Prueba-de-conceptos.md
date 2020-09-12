@@ -40,15 +40,15 @@ _...En proceso de desarrollo..._
 
 ### Nodejs:
 
-    Motor que compila javascript consiguiendo una velocidad más alta y es capaz de manejar un gran número de conexiones.
+    Motor que compila javascript consiguiendo una velocidad más alta y es capaz de manejar
+
+    un gran número de conexiones.
     
 ### Express:
 
     Es un framework para Node.js que nos proporciona funcionalidades como el enrutamiento,
 
-    opciones para gestionar sesiones y cookies,etc.
-
-    Es un framework basado en http.
+    opciones para gestionar sesiones y cookies,etc. Es un framework basado en http.
 
 ***Sequelize***:
 
