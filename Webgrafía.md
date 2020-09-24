@@ -17,3 +17,9 @@
 * Frontend
 
 [coreui](https://github.com/coreui/coreui-free-react-admin-template) 
+
+[universal-cookie](https://www.npmjs.com/package/universal-cookie)
+
+[md5-hashgenerator](https://www.md5hashgenerator.com/)
+
+[md5-instalación](https://www.npmjs.com/package/MD5)
